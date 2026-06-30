@@ -1,0 +1,40 @@
+.room-closed {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.room-closed h1 {
+  margin: 0 0 0.75rem;
+  font-size: 1.5rem;
+  color: #1a1a2e;
+}
+
+.room-closed p {
+  margin: 0 0 1.5rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+.room-closed-link {
+  color: #7c3aed;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.room-closed-link:hover {
+  text-decoration: underline;
+}
+
+.room-closed--dark h1 {
+  color: #f1f5f9;
+}
+
+.room-closed--dark p {
+  color: #94a3b8;
+}
+
+.room-closed--dark .room-closed-link {
+  color: #a78bfa;
+}

@@ -1,0 +1,25 @@
+{
+  "name": "phone-crocodile",
+  "version": "1.0.0",
+  "description": "Телефонный крокодил — цепочка рисунков для мероприятий",
+  "main": "server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "node server.js",
+    "dev:client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "node server.js",
+    "local": "cross-env SHOW_IP=true node server.js",
+    "deploy": "npm run build && node deploy/deploy-vps.js",
+    "postinstall": "cd client && npm install"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "cross-env": "^7.0.3",
+    "ssh2": "^1.17.0"
+  }
+}
